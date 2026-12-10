@@ -1,10 +1,10 @@
 description = 'Ubuntu 22.04 Jammy Jellyfish base image with no buildpacks included. To use, specify buildpacks at build time.'
 
 [lifecycle]
-version = '0.21.31'
+version = '0.21.32'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-jammy-base:0.1.310'
+image = 'docker.io/paketobuildpacks/build-jammy-base:0.1.311'
 
 [run]
 [[run.images]]
